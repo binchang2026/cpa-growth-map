@@ -75,7 +75,7 @@ const SUB=[
 {k:'ch',zh:'國文（作文與測驗）',en:'Chinese (Essay & Reading)',role:'招牌：把專業說清楚',roleEn:'Signboard: explaining clearly',tw:'bg-white/5 border border-white/20 backdrop-blur-xl',
  kp:[['作文結構','Essay structure'],['閱讀測驗','Reading comprehension']],
  sc:[['寫一份讓老闆看得懂的查核報告','A report your boss can read'],['對客戶說清楚稅務規劃','Explaining tax plans to clients']]}];
-const CASES=[{d:1,co:'東哥遊艇',code:'8478',tag:'賺錢≠有現金',tagEn:'Profit is not cash',hook:'2026 Q1 淨利 +3.57 億，營業現金流 −5.28 億',tl:[{q:'2025 Q1',ta:146.3,np:0.59,npc:0.59,ocf:2.88,ocfc:2.88,est:1},{q:'2025 Q2',ta:144.0,np:4.31,npc:4.90,ocf:0.67,ocfc:3.55,est:1},{q:'2025 Q3',ta:154.1,np:5.10,npc:10.0,ocf:2.31,ocfc:5.86},{q:'2025 Q4',ta:161.8,np:2.45,npc:12.45,ocf:2.11,ocfc:7.97,est:1},{q:'2026 Q1',ta:151.8,np:3.57,npc:3.57,ocf:-5.28,ocfc:-5.28}],hookEn:'Q1 2026: profit +NT$357m, operating cash −NT$528m',ask:'造一艘大遊艇要先墊多久的錢？現金壓力怎麼管？',askEn:'How long do you fund a yacht before the buyer pays?'},{d:2,co:'京城建設',code:'2524',tag:'資產＝負債＋權益',tagEn:'Assets = liabilities + equity',hook:'2026/9/30 總資產 404.9 億＝負債 189.6＋權益 215.3；負債比 46.8%，去年同期存貨（土地、房子）占資產 91%',hookEn:'Sep 2026: assets 40.49bn = liabilities 18.96bn + equity 21.53bn',ask:'蓋一棟 30 層的大樓，土地和工程款要先壓幾年？銀行和預售款各撐多少？',askEn:'Building a 30-floor tower: how long is your money tied up, and who funds it?',tl:[{q:'2024 Q3',ta:390.1,tl:203.5,te:186.7,inv:362.6,np:3.90,npc:9.40,ocfc:5.45},{q:'2024 Q4',ta:411.2,tl:205.5,te:205.6,inv:364.7,np:null,npc:null,ocfc:null},{q:'2025 Q3',ta:398.3,tl:188.0,te:210.3,inv:363.4,np:0.78,npc:6.36,ocfc:0.14},{q:'2026 Q2',ta:405.3,tl:192.6,te:212.7,inv:null,np:null,npc:2.31,ocfc:null},{q:'2026 Q3',ta:404.9,tl:189.6,te:215.3,inv:null,np:2.69,npc:5.00,ocfc:null,est:1}]}];
+const CASES=[{d:1,co:'東哥遊艇',code:'8478',tag:'賺錢≠有現金',tagEn:'Profit is not cash',hook:'2026 Q1 淨利 +3.57 億，營業現金流 −5.28 億',tl:[{q:'2025 Q1',ta:146.3,np:0.59,npc:0.59,ocf:2.88,ocfc:2.88,est:1},{q:'2025 Q2',ta:144.0,np:4.31,npc:4.90,ocf:0.67,ocfc:3.55,est:1},{q:'2025 Q3',ta:154.1,np:5.10,npc:10.0,ocf:2.31,ocfc:5.86},{q:'2025 Q4',ta:161.8,np:2.45,npc:12.45,ocf:2.11,ocfc:7.97,est:1},{q:'2026 Q1',ta:151.8,np:3.57,npc:3.57,ocf:-5.28,ocfc:-5.28}],hookEn:'Q1 2026: profit +NT$357m, operating cash −NT$528m',ask:'造一艘大遊艇要先墊多久的錢？現金壓力怎麼管？',askEn:'How long do you fund a yacht before the buyer pays?'},{d:2,co:'東哥遊艇',code:'8478',tag:'資產＝負債＋權益',tagEn:'Assets = liabilities + equity',hook:'2026/3/31 總資產 151.8 億＝負債 56.1＋權益 95.6；負債比從 44% 降到 37%',hookEn:'Mar 2026: assets 15.18bn = liabilities 5.61bn + equity 9.56bn',ask:'一季內負債少了 15 億，是先還銀行嗎？造船的錢接下來靠什麼撐？',askEn:'Liabilities fell NT$1.5bn in one quarter — what funds the next yachts?',tl:[{q:'2025 Q3',ta:154.1,tl:68.6,te:85.5,ca:115.5,np:5.10,npc:10.0,ocfc:5.86},{q:'2025 Q4',ta:161.8,tl:71.3,te:90.6,ca:122.6,np:2.45,npc:12.45,ocfc:7.97,est:1},{q:'2026 Q1',ta:151.8,tl:56.1,te:95.6,ca:112.6,np:3.57,npc:3.57,ocfc:-5.28},{q:'2026 Q2',ta:156.5,tl:64.9,te:91.5,ca:null,np:null,npc:null,ocfc:-11.1,est:1},{q:'2026 Q3',ta:156.3,tl:64.1,te:92.2,ca:null,np:null,npc:null,ocfc:null}]}];
 const DAYS=[['為什麼要看財報、三大報表是什麼','Why read statements; the big three','10 分鐘・觀念',0],['資產負債表：資產＝負債＋權益','Balance sheet: assets = liabilities + equity','15 分鐘',0],['綜合損益表：從營收到淨利','Income statement: revenue to net income','15 分鐘',0],['現金流量表：賺錢不等於有現金','Cash flow: profit is not cash','15 分鐘',0],['收入認列：什麼時候算賺到','Revenue recognition: when is it earned','15 分鐘',0],['毛利率怎麼算、怎麼看','Gross margin: calculate and read it','10 分鐘・指標',0],['週複習＋財報快照 #1（上市櫃公司）','Review + Snapshot #1 (a listed company)','20 分鐘・出口 A',1],['存貨與存貨週轉天數','Inventory and days inventory','15 分鐘・指標',0],['應收帳款與收款天數','Receivables and days receivable','15 分鐘・指標',0],['應付帳款與現金循環','Payables and the cash cycle','15 分鐘',0],['不動產廠房設備與折舊','PP&E and depreciation','15 分鐘',0],['負債與利息：借錢經營的代價','Debt and interest: the cost of borrowing','15 分鐘',0],['營業利益率與淨利率','Operating and net margin','10 分鐘・指標',0],['週複習＋財報快照 #2（苓雅陌開名單一家，推估版）','Review + Snapshot #2 (a cold-visit company, estimated)','20 分鐘・出口 A',1]];
 let st={};try{st=JSON.parse(localStorage.getItem('cpamap')||'{}')}catch(e){}
 let DB=null,dbT=null;
@@ -105,7 +105,7 @@ function building(){return `<div class="rounded-3xl bg-black/30 border border-wh
  ${block('ia','w-full bg-amber-900/60 border-2 border-amber-300/60 text-center')}
  <p class="text-center text-xs text-slate-400">點任一塊磚看重點 ・ Tap a block · 磚的亮度＝完成度 Fill = progress</p></div>`}
 const KEY={0:{s:'ia',kp:[0,6],pts:['三張表回答三個問題：家當→資產負債表、賺多少→損益表、錢去哪→現金流量表','資產負債表＝季末那一天的照片；損益表給「單季＋累計」；現金流量表季報只給累計','賺錢 ≠ 有現金：東哥 2026 Q1 淨利 +3.57 億、營業現金流 −5.28 億']},
- 1:{s:'ia',kp:[0,1,2,5],pts:['資產 A ＝ 負債 L ＋ 權益 E，天平永遠平衡','預收訂金是「合約負債」，交屋前不是營收','負債比＝負債÷資產：京城 46.8%，每 100 元家當 47 元是借的','建商買地蓋房屬於營業現金流出']}};
+ 1:{s:'ia',kp:[0,2,5],pts:['資產 A ＝ 負債 L ＋ 權益 E，天平永遠平衡','東哥 2026/3/31：151.8 ＝ 56.1 ＋ 95.6，負債比 37%','還錢讓資產、負債一起變小，不是費用、不影響淨利','負債比＝負債÷資產：每 100 元家當有幾元是借的']}};
 const lesSubj=i=>(KEY[i]&&KEY[i].s)||'ia';
 function card(){const s=SUB.find(x=>x.k===cur),p=pct(s),dn=s.kp.filter((_,i)=>st[s.k+i]).length;
  const L=Object.keys(LES).map(Number).sort((a,b)=>a-b).filter(i=>lesSubj(i)===s.k);
@@ -301,20 +301,22 @@ LES[0]={t:'D1',steps:['痛點','時間軸','動手','考點','輸出'],stepsEn:[
 /* ===== LESSON D2 ===== */
 /* 平台改進：上一課測驗自動回顧（之後每課在 QZ 補一筆即可） */
 const QZ={0:{ok:2,o:['資產負債表','綜合損益表','現金流量表','三張都會變'],q:'遊艇交船賣 12.6 億、尾款還沒收，哪一張表「不會」變？',why:'沒收到錢→現金流量表不變；但應收帳款 +12.6，資產負債表其實變了。'},
- 1:{ok:1,o:['營收 +39.6','資產 +39.6、負債 +39.6','權益 +39.6','資產負債表不變'],q:'京城收到預售屋訂金 39.6 億，當下哪個正確？',why:'訂金＝欠客戶一間房子→合約負債；還沒交屋，不是營收。'}};
+ 1:{ok:1,o:['淨利 −24','資產 −24、負債 −24','權益 −24','費用 +24'],q:'東哥用現金還銀行 24 億（示意），當下哪個正確？',why:'還錢＝資產和負債一起變小；不是費用，淨利和權益都不動。'}};
 const recap=i=>{const z=QZ[i],a=st['q'+i];if(!z||a===undefined)return '';const ok=a===z.ok;return `<div class="pop rounded-xl ring-1 ${ok?'bg-emerald-500/15 ring-emerald-300/40':'bg-rose-500/15 ring-rose-300/50'} p-2 mb-3 text-sm">🔁 <b>D${i+1} 測驗回顧</b> <span class="en text-xs text-slate-400">Last quiz</span>：${z.q} 你選「${z.o[a]}」${ok?'✅ 答對':'❌ 正解「'+z.o[z.ok]+'」'}。${z.why}${!ok&&i===0?' <b class="text-amber-300">今天就專門學這張最常變的表。</b>':''}</div>`};
 const SIM2=[
- {zh:'① 股東出資 210.3',en:'Owners put in 210.3',c:210.3,inv:0,loan:0,cl:0,cap:210.3,re:0,rev:0,cogs:0,exp:0,ocf:0,fin:210.3},
- {zh:'② 向銀行借 150',en:'Borrow 150 from banks',c:360.3,inv:0,loan:150,cl:0,cap:210.3,re:0,rev:0,cogs:0,exp:0,ocf:0,fin:360.3},
- {zh:'③ 預售屋收訂金 39.6',en:'Pre-sale deposits 39.6',c:399.9,inv:0,loan:150,cl:39.6,cap:210.3,re:0,rev:0,cogs:0,exp:0,ocf:39.6,fin:360.3},
- {zh:'④ 買地、蓋房 380',en:'Buy land & build 380',c:19.9,inv:380,loan:150,cl:39.6,cap:210.3,re:0,rev:0,cogs:0,exp:0,ocf:-340.4,fin:360.3},
- {zh:'⑤ 交屋賣房＋付費用',en:'Hand over homes, pay costs',c:35.4,inv:369.5,loan:150,cl:39.6,cap:210.3,re:5,rev:21.9,cogs:10.5,exp:6.4,ocf:-324.9,fin:360.3}];
+ {zh:'① 股東出資 92',en:'Owners put in 92',c:92,inv:0,loan:0,cl:0,cap:92,re:0,rev:0,cogs:0,exp:0,ocf:0,fin:92},
+ {zh:'② 向銀行借 70',en:'Borrow 70',c:162,inv:0,loan:70,cl:0,cap:92,re:0,rev:0,cogs:0,exp:0,ocf:0,fin:162},
+ {zh:'③ 賒購材料 10',en:'Buy materials on credit 10',c:162,inv:10,loan:70,cl:10,cap:92,re:0,rev:0,cogs:0,exp:0,ocf:0,fin:162},
+ {zh:'④ 付現造船 120',en:'Pay 120 to build yachts',c:42,inv:130,loan:70,cl:10,cap:92,re:0,rev:0,cogs:0,exp:0,ocf:-120,fin:162},
+ {zh:'⑤ 交船收現＋付費用',en:'Deliver a yacht, pay costs',c:53,inv:122.6,loan:70,cl:10,cap:92,re:3.6,rev:12.6,cogs:7.4,exp:1.6,ocf:-109,fin:162},
+ {zh:'⑥ 還銀行 24',en:'Repay the bank 24',c:29,inv:122.6,loan:46,cl:10,cap:92,re:3.6,rev:12.6,cogs:7.4,exp:1.6,ocf:-109,fin:138}];
 const LINK2=[
- [{t:'A',c:'sky',k:['c','cap','fin'],zh:'股東拿錢進來：現金 +210.3、股本 +210.3（權益）——這部分是「自己的」',en:'Owners’ money: asset up, equity up'}],
- [{t:'A',c:'rose',k:['c','loan','fin'],zh:'向銀行借 150：現金 +150、借款 +150（負債）。錢變多了，但不是你的',en:'Borrowed cash: asset up, liability up'}],
- [{t:'A',c:'amber',k:['c','cl','ocf'],zh:'預售收訂金 39.6：現金 +、合約負債 +（欠客戶一間房子），還不是營收',en:'Deposits are a liability, not revenue'}],
- [{t:'A',c:'violet',k:['c','inv','ocf'],zh:'買地蓋房 380：現金變成存貨，資產總額不變；建商買地算「營業」現金流出',en:'Cash turns into inventory; total assets unchanged'}],
- [{t:'A',c:'emerald',k:['rev','cogs','inv'],zh:'交屋：營收 21.9，房子成本 10.5 離開存貨',en:'Handover: revenue 21.9, cost 10.5 leaves inventory'},{t:'B',c:'pink',k:['exp','c','ocf'],zh:'付管銷、利息、稅 6.4，現金淨流入 15.5',en:'Pay expenses 6.4'},{t:'C',c:'sky',k:['np','re'],zh:'淨利 5.0 進保留盈餘：權益變大',en:'Profit 5.0 adds to equity'}]];
+ [{t:'A',c:'sky',k:['c','cap','fin'],zh:'股東拿錢進來：現金 +92、股本 +92（權益）——這部分是「自己的」',en:'Owners’ money: asset up, equity up'}],
+ [{t:'A',c:'rose',k:['c','loan','fin'],zh:'向銀行借 70：現金 +70、借款 +70（負債）。錢變多了，但不是你的',en:'Borrowed cash: asset up, liability up'}],
+ [{t:'A',c:'amber',k:['inv','cl'],zh:'賒購材料 10：存貨 +10、應付帳款 +10，現金一毛沒動',en:'On credit: inventory up, payables up, no cash'}],
+ [{t:'A',c:'violet',k:['c','inv','ocf'],zh:'付現造船 120：現金變成船塢裡造到一半的遊艇（存貨），總資產不變',en:'Cash turns into yachts in progress; total assets unchanged'}],
+ [{t:'A',c:'emerald',k:['rev','cogs','inv'],zh:'交船：營收 12.6，這艘船的成本 7.4 離開存貨',en:'Delivery: revenue 12.6, cost 7.4 leaves inventory'},{t:'B',c:'pink',k:['exp','c','ocf'],zh:'收現 12.6、付管銷與稅 1.6',en:'Cash in 12.6, expenses 1.6'},{t:'C',c:'sky',k:['np','re'],zh:'淨利 3.6 進保留盈餘：權益變大',en:'Profit 3.6 adds to equity'}],
+ [{t:'A',c:'rose',k:['c','loan','fin'],zh:'還銀行 24：資產、負債一起變小，權益和淨利都不動——負債比降到 37%',en:'Repayment: assets and liabilities both shrink'}]];
 const Z2={c:0,inv:0,loan:0,cl:0,cap:0,re:0,rev:0,cogs:0,exp:0,ocf:0,fin:0};
 const v2=(s,k)=>r1(k==='A'?s.c+s.inv:k==='L'?s.loan+s.cl:k==='E'?s.cap+s.re:k==='np'?s.rev-s.cogs-s.exp:k==='net'?s.ocf+s.fin:s[k]);
 function simView2(){const s=sim<0?Z2:SIM2[sim],pv=sim<1?Z2:SIM2[sim-1],L=sim<0?[]:LINK2[sim];
@@ -324,75 +326,75 @@ function simView2(){const s=sim<0?Z2:SIM2[sim],pv=sim<1?Z2:SIM2[sim-1],L=sim<0?[
   return `<div class="relative flex justify-between items-center gap-2 px-2 -mx-2 rounded-lg transition ${tot?'border-t border-white/20 mt-0.5 font-black':''} ${l?`bg-${l.c}-400/20 ring-2 ring-${l.c}-300`:''}">${l?`<span class="pop absolute -left-3 w-5 h-5 rounded-full bg-${l.c}-300 text-black text-[11px] font-black grid place-items-center">${l.t}</span>`:''}<span class="pl-2">${zh} <span class="en text-[11px] text-slate-400">${en}</span></span><span class="flex items-center gap-1">${d&&(l||tot)?`<span class="pop en text-xs font-black px-1.5 rounded bg-${d>0?'emerald':'rose'}-400 text-black">${d>0?'+':''}${d}</span>`:''}<b class="en ${tot?'text-lg text-amber-300':'text-base'} tabular-nums" data-to="${v}" data-from="${v2(pv,k)}">${v}</b></span></div>`};
  const quiet=L.length&&!L.some(l=>l.k.some(k=>['rev','cogs','exp','np'].includes(k)));
  const card=(ic,q,qEn,name,nameEn,body,col,keys,sleep)=>`<div class="relative rounded-2xl p-2.5 pl-4 ${col} ${sleep?'opacity-60':''}"><p class="font-black leading-tight">${ic} ${q}${sleep?' <span class="zz inline-block">😴</span>':''}</p><p class="en text-[11px] opacity-70">${qEn}</p><p class="my-0.5 h-6">${seen(keys)?`<span class="pop inline-block rounded-full bg-white text-black text-xs font-black px-2 py-0.5">✓ ${name} <span class="en font-semibold">${nameEn}</span></span>`:'<span class="text-xs text-slate-500">？ 哪張表在回答它</span>'}</p>${body}</div>`;
- const A=v2(s,'A'),W=4.1,seg=(v,c)=>v>0?`<i class="block h-full ${c} transition-all duration-700" style="width:${v/W}%"></i>`:'';
+ const A=v2(s,'A'),W=1.7,seg=(v,c)=>v>0?`<i class="block h-full ${c} transition-all duration-700" style="width:${v/W}%"></i>`:'';
  const scale=`<div class="rounded-xl bg-black/50 p-2 mt-2 text-xs grid gap-1"><div class="flex items-center gap-2"><span class="w-24">資產 A <span class="en text-slate-400">what you own</span></span><div class="flex-1 h-4 rounded bg-white/5 flex overflow-hidden">${seg(s.c,'bg-cyan-400')}${seg(s.inv,'bg-violet-400')}</div><b class="en text-base w-14 text-right">${A}</b></div><div class="flex items-center gap-2"><span class="w-24">負債＋權益 <span class="en text-slate-400">L + E</span></span><div class="flex-1 h-4 rounded bg-white/5 flex overflow-hidden">${seg(s.loan,'bg-rose-400')}${seg(s.cl,'bg-amber-400')}${seg(s.cap,'bg-sky-400')}${seg(s.re,'bg-emerald-400')}</div><b class="en text-base w-14 text-right">${r1(v2(s,'L')+v2(s,'E'))}</b></div><p class="text-center ${sim<0?'text-slate-500':'text-emerald-300 font-black'}">⚖️ ${sim<0?'按下第一個事件，看天平兩邊怎麼一起動':`兩邊永遠一樣重：${A} ＝ ${v2(s,'L')} ＋ ${v2(s,'E')} ✓ <span class="en font-normal">Always balanced</span>`}</p></div>`;
  return `<div class="grid sm:grid-cols-3 gap-2 text-sm">
- ${card('📸','家當有多少？有多少是借的？','What do we own — and who paid for it?','資產負債表','Balance sheet',row('c','現金','Cash')+row('inv','存貨（土地、房子）','Land & homes')+row('A','資產 A','Assets',1)+row('loan','銀行借款','Bank loans')+row('cl','合約負債（預收房款）','Deposits')+row('L','負債 L','Liabilities',1)+row('cap','股本','Share capital')+row('re','保留盈餘','Retained')+row('E','權益 E','Equity',1),'bg-sky-500/10 ring-1 ring-sky-300/30',['c','inv','loan','cl','cap','re'])}
- ${card('🏆','這段期間有沒有賺？','Did we earn anything?','綜合損益表','Income statement',row('rev','營收','Revenue')+row('cogs','營業成本','Cost of homes')+row('exp','費用（管銷、利息、稅）','Expenses & tax')+row('np','淨利','Profit',1),'bg-emerald-500/10 ring-1 ring-emerald-300/30',['rev','cogs','exp','np'],quiet)}
+ ${card('📸','家當有多少？有多少是借的？','What do we own — and who paid for it?','資產負債表','Balance sheet',row('c','現金','Cash')+row('inv','存貨（造到一半的遊艇）','Yachts in progress')+row('A','資產 A','Assets',1)+row('loan','銀行借款','Bank loans')+row('cl','應付帳款（欠供應商）','Payables')+row('L','負債 L','Liabilities',1)+row('cap','股本','Share capital')+row('re','保留盈餘','Retained')+row('E','權益 E','Equity',1),'bg-sky-500/10 ring-1 ring-sky-300/30',['c','inv','loan','cl','cap','re'])}
+ ${card('🏆','這段期間有沒有賺？','Did we earn anything?','綜合損益表','Income statement',row('rev','營收','Revenue')+row('cogs','營業成本','Cost of yachts')+row('exp','費用（管銷、利息、稅）','Expenses & tax')+row('np','淨利','Profit',1),'bg-emerald-500/10 ring-1 ring-emerald-300/30',['rev','cogs','exp','np'],quiet)}
  ${card('🪣','錢從哪來、去哪？','Where did cash go?','現金流量表','Cash flow statement',row('ocf','營業現金流','Operating')+row('fin','籌資現金流','Financing')+row('net','現金淨增加','Net change',1),'bg-rose-500/10 ring-1 ring-rose-300/30',['ocf','fin','net'])}
  </div>${scale}
- <div class="mt-1.5 grid gap-1 text-sm">${sim<0?'<p class="rounded-xl bg-black/40 p-2">從零開一家建設公司。單位億元；數字湊成接近京城 2026/9/30 的資產負債表，交易過程與順序為示意，不代表公司實際交易。<span class="en text-slate-400">Illustrative, NT$100m.</span></p>':L.map((l,i)=>`<p class="pop rounded-xl bg-black/40 p-1 pl-3 border-l-4 border-${l.c}-300" style="animation-delay:${.15+i*.2}s"><b class="inline-grid place-items-center w-5 h-5 rounded-full bg-${l.c}-300 text-black text-xs mr-1">${l.t}</b>${l.zh}<span class="en text-slate-400 text-xs"> ${l.en}</span></p>`).join('')+(sim===4?'<p class="pop rounded-xl bg-amber-300 text-black font-black p-1.5 text-center" style="animation-delay:.9s">404.9 ＝ 189.6 ＋ 215.3 ≈ 京城 2026/9/30 實際；負債比 46.8%：每 100 元家當，47 元是借的</p>':'')+(sim===4?`<div class="pop grid sm:grid-cols-3 gap-1.5" style="animation-delay:1.3s">${[['sky','📸 資產負債表','🔗 你的機車 10 萬＝車貸 6 萬＋自己出 4 萬','💥 以為 405 億都是老闆的，近一半是借的','🤪 天平一邊堆滿土地，另一邊銀行經理和股東在疊羅漢'],['emerald','🏆 損益表','🔗 收訂金那天，你還沒賺','💥 預售賣光，營收卻掛零的焦慮','🤪 損益表在工地旁打瞌睡，交屋鞭炮才把它炸醒'],['rose','🪣 現金流量表','🔗 建商買地＝你進貨，算營業','💥 一口氣噴出 380 億的心痛','🤪 一塊地像吸管，把整桶水吸乾']].map(x=>`<div class="rounded-xl bg-${x[0]}-400/25 ring-1 ring-${x[0]}-300 p-1.5 text-xs"><b>✓ ${x[1]}</b><br>${x[2]}<br>${x[3]}<br>${x[4]}</div>`).join('')}</div>`:'')}</div>
+ <div class="mt-1.5 grid gap-1 text-sm">${sim<0?'<p class="rounded-xl bg-black/40 p-2">從零開一家遊艇廠。單位億元；數字湊成接近東哥 2026/3/31 的資產負債表，交易過程與順序為示意，不代表公司實際交易。<span class="en text-slate-400">Illustrative, NT$100m.</span></p>':L.map((l,i)=>`<p class="pop rounded-xl bg-black/40 p-1 pl-3 border-l-4 border-${l.c}-300" style="animation-delay:${.15+i*.2}s"><b class="inline-grid place-items-center w-5 h-5 rounded-full bg-${l.c}-300 text-black text-xs mr-1">${l.t}</b>${l.zh}<span class="en text-slate-400 text-xs"> ${l.en}</span></p>`).join('')+(sim===5?'<p class="pop rounded-xl bg-amber-300 text-black font-black p-1.5 text-center" style="animation-delay:.9s">151.6 ＝ 56.0 ＋ 95.6 ≈ 東哥 2026/3/31 實際 151.8 ＝ 56.1 ＋ 95.6；負債比 37%：每 100 元家當，37 元是借的</p>':'')+(sim===5?`<div class="pop grid sm:grid-cols-3 gap-1.5" style="animation-delay:1.3s">${[['sky','📸 資產負債表','🔗 你的機車 10 萬＝車貸 4 萬＋自己出 6 萬','💥 以為 150 億都是老闆的，其實 56 億是欠人的','🤪 天平一邊停滿遊艇，另一邊銀行經理和股東在疊羅漢'],['emerald','🏆 損益表','🔗 借錢、還錢那天，你沒賺也沒賠','💥 還了 24 億，淨利卻一毛沒變的錯愕','🤪 損益表在船塢旁打瞌睡，交船汽笛才把它叫醒'],['rose','🪣 現金流量表','🔗 造船先付錢＝你先墊材料費','💥 一口氣付出 120 億的心痛','🤪 一艘船像吸管，把整桶水吸乾']].map(x=>`<div class="rounded-xl bg-${x[0]}-400/25 ring-1 ring-${x[0]}-300 p-1.5 text-xs"><b>✓ ${x[1]}</b><br>${x[2]}<br>${x[3]}<br>${x[4]}</div>`).join('')}</div>`:'')}</div>
  <div class="flex flex-wrap gap-1.5 mt-2 pt-2 border-t border-white/10">${SIM2.map((e,i)=>`<button data-ev="${i}" class="rounded-full px-3 py-1 text-sm font-bold ${i<=sim?'bg-amber-400 text-black':i===sim+1?'bg-white/15 ring-2 ring-amber-300 animate-pulse':'bg-white/5 text-slate-500'}" ${i>sim+1?'disabled':''}>${e.zh}<span class="en block text-[11px] font-normal">${e.en}</span></button>`).join('')}<button data-ev="-1" class="rounded-full px-3 py-1 text-xs bg-white/5">↺ 重來 Reset</button></div>`}
 const LV2=[
-()=>`${recap(0)}<p class="text-xs font-bold text-rose-300">第 1 步 痛點 ・ <span class="en">Start from the pain</span></p><h2 class="font-black text-2xl sm:text-4xl mt-1 leading-tight">「我有地、有廠房，<br>銀行為什麼說我<span class="text-rose-400">借太多</span>？」</h2><p class="en text-lg text-amber-200/80">“I own land and a factory — why does the bank say I owe too much?”</p>
+()=>`${recap(0)}<p class="text-xs font-bold text-rose-300">第 1 步 痛點 ・ <span class="en">Start from the pain</span></p><h2 class="font-black text-2xl sm:text-4xl mt-1 leading-tight">「我有船、有廠房，<br>銀行為什麼說我<span class="text-rose-400">借太多</span>？」</h2><p class="en text-lg text-amber-200/80">“I own yachts and a factory — why does the bank say I owe too much?”</p>
 <div class="grid sm:grid-cols-3 gap-2 mt-4 text-center"><div class="rounded-2xl bg-black/40 p-3"><b class="en text-3xl text-amber-300">171 萬</b><p class="text-xs">家中小企業 SMEs</p></div><div class="rounded-2xl bg-black/40 p-3"><b class="en text-3xl text-amber-300">≈155</b><p class="text-xs">家／每間會計或記帳事務所<span class="en block">per accounting office</span></p></div><div class="rounded-2xl bg-black/40 p-3"><b class="en text-3xl text-amber-300">有≠是你的</b><p class="text-xs">家當裡，多少是借來的？<span class="en block">Owning is not owning outright</span></p></div></div>
 <div class="mt-4 rounded-2xl bg-cyan-400/10 ring-2 ring-cyan-300/50 p-3 text-center"><b class="en text-3xl sm:text-5xl tracking-wide">資產 <span class="text-cyan-300">A</span> ＝ 負債 <span class="text-rose-300">L</span> ＋ 權益 <span class="text-sky-300">E</span></b><p class="text-sm mt-1">你有的東西 ＝ 借來的 ＋ 自己的 <span class="en text-slate-400">What you own = what you borrowed + what is yours</span></p></div>
 <p class="mt-3 text-lg" style="font-family:'LXGW WenKai TC',serif">今天的終點：用這一條等式，跟老闆講清楚「你的家當，有幾成是銀行的」。<span class="en block text-base text-slate-400">Today’s goal: tell an owner how much of the business the bank really owns.</span></p>`,
-()=>{const c=CASES.find(x=>x.d===2),T=c.tl,s=T[tq],qn=+s.q.slice(-1),yr=s.q.slice(0,4),end=3*qn,M=[1,2,3,4,5,6,7,8,9,10,11,12],key=T.length-1;
+()=>{const c=CASES.find(x=>x.d===2),T=c.tl,s=T[tq],qn=+s.q.slice(-1),yr=s.q.slice(0,4),end=3*qn,M=[1,2,3,4,5,6,7,8,9,10,11,12],key=2;
  const n=v=>`${v>0?'+':''}${v}`;
  const bar=(from,to,col,lab,v)=>v==null?`<div class="h-7 rounded bg-white/5 grid place-items-center text-xs text-slate-500">— 這季沒查到公開數字，請到公開資訊觀測站補 Not found</div><p class="text-[11px] text-slate-400 mb-1">${lab}</p>`:`<div class="relative grid grid-cols-12 gap-0.5 h-7">${M.map((m,i)=>`<div class="rounded ${i>=from&&i<to?(v<0?'bg-rose-500':col)+' grow-x':'bg-white/5'}" style="${i>=from&&i<to?`animation-delay:${(i-from)*60}ms`:''}"></div>`).join('')}<b class="pop absolute top-0.5 en text-base px-1.5 rounded bg-black/70" style="left:calc(${to/12*100}% + 4px);${to>=11?'left:auto;right:4px':''}">${n(v)}</b></div><p class="text-[11px] text-slate-400 mb-1">${lab}</p>`;
  const lr=Math.round(s.tl/s.ta*1000)/10;
- return `<p class="text-xs font-bold text-fuchsia-300">第 2 步 時間軸 × 真實案例 ・ <span class="en">Timeline with a real company</span></p><h2 class="font-black text-xl sm:text-3xl mt-1">${c.co}（${c.code}）：每次快門，<mark class="bg-cyan-300 text-black px-1">天平都平衡</mark></h2><p class="en text-amber-200/80 text-sm">Kaohsiung home builder. Unit: NT$ 億 (100m). Quarters with public numbers I could find.</p>
+ return `<p class="text-xs font-bold text-fuchsia-300">第 2 步 時間軸 × 真實案例 ・ <span class="en">Timeline with a real company</span></p><h2 class="font-black text-xl sm:text-3xl mt-1">${c.co}（${c.code}）：每次快門，<mark class="bg-cyan-300 text-black px-1">天平都平衡</mark></h2><p class="en text-amber-200/80 text-sm">Kaohsiung yacht builder. Unit: NT$ 億 (100m).</p>
 <div class="flex flex-wrap gap-1.5 mt-2">${T.map((x,i)=>`<button data-tq="${i}" class="rounded-full px-3 py-1 text-sm font-bold en ${i===tq?'bg-fuchsia-400 text-black scale-105':'bg-white/10'} ${i===key&&tq!==key?'ring-2 ring-amber-300 animate-pulse':''} transition">${x.q}</button>`).join('')}</div>
 <div class="rounded-2xl bg-black/40 p-3 mt-2"><div class="grid grid-cols-12 gap-0.5 text-center text-[11px] text-slate-400 en">${M.map(m=>`<span>${yr}/${m}</span>`).join('')}</div>
 <p class="text-sm font-bold mt-1">📸 資產負債表：只拍 ${['3/31','6/30','9/30','12/31'][qn-1]} 那一天 <span class="en text-xs text-slate-400">one photo on the last day</span></p>
 <div class="grid grid-cols-12 gap-0.5 h-8 items-center">${M.map((m,i)=>`<div class="relative h-full rounded bg-white/5 grid place-items-center">${(i+1)%3===0&&i<end?(i===end-1?`<span class="text-xl">📸</span><span class="flash absolute inset-0 rounded bg-white"></span>`:'<span class="text-lg opacity-30">📸</span>'):''}</div>`).join('')}</div>
-<div class="grid gap-1 mt-1 text-xs"><div class="flex items-center gap-2"><span class="w-16">資產 A</span><div class="flex-1 h-5 rounded bg-white/5 flex overflow-hidden">${s.inv?`<i class="grow-x bg-violet-400 grid place-items-center text-black font-bold" style="width:${s.inv/4.2}%">存貨 ${s.inv}</i><i class="grow-x bg-cyan-400" style="width:${(s.ta-s.inv)/4.2}%"></i>`:`<i class="grow-x bg-cyan-400" style="width:${s.ta/4.2}%"></i>`}</div><b class="en text-base w-12 text-right">${s.ta}</b></div>
-<div class="flex items-center gap-2"><span class="w-16">L ＋ E</span><div class="flex-1 h-5 rounded bg-white/5 flex overflow-hidden"><i class="grow-x bg-rose-400 grid place-items-center text-black font-bold" style="width:${s.tl/4.2}%">負債 ${s.tl}</i><i class="grow-x bg-sky-400 grid place-items-center text-black font-bold" style="width:${s.te/4.2}%;animation-delay:.2s">權益 ${s.te}</i></div><b class="en text-base w-12 text-right">${r1(s.tl+s.te)}</b></div>
-<p class="text-[11px] text-slate-400">負債比 Debt ratio <b class="en text-sm text-rose-300">${lr}%</b>${s.inv?`・存貨占資產 <b class="en text-sm text-violet-300">${Math.round(s.inv/s.ta*100)}%</b>`:'・這季存貨待查'}（四捨五入，兩邊可能差 0.1）</p></div>
+<div class="grid gap-1 mt-1 text-xs"><div class="flex items-center gap-2"><span class="w-16">資產 A</span><div class="flex-1 h-5 rounded bg-white/5 flex overflow-hidden">${s.ca?`<i class="grow-x bg-violet-400 grid place-items-center text-black font-bold" style="width:${s.ca/1.7}%">流動資產 ${s.ca}</i><i class="grow-x bg-cyan-400" style="width:${(s.ta-s.ca)/1.7}%"></i>`:`<i class="grow-x bg-cyan-400" style="width:${s.ta/1.7}%"></i>`}</div><b class="en text-base w-12 text-right">${s.ta}</b></div>
+<div class="flex items-center gap-2"><span class="w-16">L ＋ E</span><div class="flex-1 h-5 rounded bg-white/5 flex overflow-hidden"><i class="grow-x bg-rose-400 grid place-items-center text-black font-bold" style="width:${s.tl/1.7}%">負債 ${s.tl}</i><i class="grow-x bg-sky-400 grid place-items-center text-black font-bold" style="width:${s.te/1.7}%;animation-delay:.2s">權益 ${s.te}</i></div><b class="en text-base w-12 text-right">${r1(s.tl+s.te)}</b></div>
+<p class="text-[11px] text-slate-400">負債比 Debt ratio <b class="en text-sm text-rose-300">${lr}%</b>${s.ca?`・流動資產（多半是造到一半的遊艇）占 <b class="en text-sm text-violet-300">${Math.round(s.ca/s.ta*100)}%</b>`:''}（四捨五入，兩邊可能差 0.1）</p></div>
 <p class="text-sm font-bold mt-1">🏆 損益表：單季 vs 今年累計 <span class="en text-xs text-slate-400">Income statement</span></p>
 ${bar(end-3,end,'bg-emerald-400','「單季」淨利 This quarter'+(s.est?'（累計相減推算）':''),s.np)}${bar(0,end,'bg-emerald-700','「今年累計」淨利 Year to date',s.npc)}
 <p class="text-sm font-bold">🪣 現金流量表：只有累計 <span class="en text-xs text-slate-400">Cash flow — YTD only</span></p>
 ${bar(0,end,'bg-sky-500','營業現金流「今年累計」Operating, YTD',s.ocfc)}</div>
-<div class="rounded-xl ${tq===key?'bg-amber-300 text-black':'bg-black/40'} p-2 mt-2 text-sm font-bold transition">${tq===key?`⚖️ 2026/9/30：404.9 ＝ 189.6 ＋ 215.3，每 100 元家當 47 元是借的；去年同期存貨占資產 91%、現金只有 3%。🗣 陌開一句：「${c.ask}」`:'💥 陷阱：總資產很大，不代表老闆很有錢——先看右邊有多少是負債。👉 最後點 2026 Q3。'}</div>
-<p class="text-[11px] text-slate-400 mt-1">🤪 建商的資產負債表像一張「土地相簿」。資料：2026 Q2、Q3 取自公司重大訊息（2026/8/12、11/11）；2024 Q3、2024 Q4、2025 Q3 取自公司 114 年第三季合併財報；2026 Q3 單季淨利＝累計 5.00−上半年 2.31 推算（與單季 EPS 0.73 相符）。中間缺的季別與 2026 存貨、現金流，以公開資訊觀測站為準。</p>`},
-()=>`<p class="text-xs font-bold text-amber-300">第 3 步 動手：從零開一家建設公司 ・ <span class="en">Build Kingtown’s balance sheet yourself (illustrative)</span></p><h2 class="font-black text-xl sm:text-2xl mt-1 mb-1">按 5 個事件，看天平怎麼一直保持平衡</h2><div id="sim">${simView2()}</div>`,
+<div class="rounded-xl ${tq===key?'bg-amber-300 text-black':'bg-black/40'} p-2 mt-2 text-sm font-bold transition">${tq===key?`⚖️ 2026/3/31：151.8 ＝ 56.1 ＋ 95.6。比上一季：負債少了 15.2 億、權益多了 5.0 億（推測多半是還款與當季獲利 3.57 億），負債比從 44% 降到 37%。🗣 陌開一句：「${c.ask}」`:'💥 陷阱：總資產很大，不代表老闆很有錢——先看右邊有多少是負債。👉 最後點 2026 Q1。'}</div>
+<p class="text-[11px] text-slate-400 mt-1">🤪 遊艇廠的資產負債表像一座「停滿半成品遊艇的船塢」。資料：資產、負債、權益取自 HiStock 整理；淨利取自公司公告與新聞（2025 Q4 為全年減前三季推算）；現金流取自玩股網，2026 Q2 累計為兩季相加推算。正式數字以公開資訊觀測站為準。</p>`},
+()=>`<p class="text-xs font-bold text-amber-300">第 3 步 動手：從零開一家遊艇廠 ・ <span class="en">Build Tung Ho’s balance sheet yourself (illustrative)</span></p><h2 class="font-black text-xl sm:text-2xl mt-1 mb-1">按 6 個事件，看天平怎麼一直保持平衡</h2><div id="sim">${simView2()}</div>`,
 ()=>`<p class="text-xs font-bold text-emerald-300">第 4 步 考點 ・ <span class="en">What the exam asks（中級會計 Intermediate Accounting）</span></p>
 <div class="grid sm:grid-cols-3 gap-2 mt-2 text-sm"><div class="rounded-2xl bg-black/40 p-3"><b>會計恆等式</b><span class="en block text-slate-400">Accounting equation</span>每筆交易至少動兩個地方（複式簿記），所以 A＝L＋E 永遠成立。</div>
-<div class="rounded-2xl bg-black/40 p-3"><b>負債的定義</b><span class="en block text-slate-400">Definition of a liability</span>因過去事項而負有的<b>現時義務</b>。預收房款＝欠客戶一間房子→<b>合約負債</b>（IFRS 15）。</div>
-<div class="rounded-2xl bg-black/40 p-3"><b>流動 vs 非流動</b><span class="en block text-slate-400">Current vs non-current</span>依<b>營業週期</b>判斷：建商蓋房要好幾年，土地、在建房地仍列<b>流動資產</b>（IAS 1）。</div></div>
-<div class="rounded-2xl bg-amber-400/10 ring-1 ring-amber-300/50 p-4 mt-3"><b>小測驗：${QZ[1].q}</b><span class="en block text-sm text-slate-400">Quiz: Kingtown collects 39.6 in pre-sale deposits. Which is right?</span>
-<div class="grid sm:grid-cols-4 gap-2 mt-2">${QZ[1].o.map((o,i)=>`<button data-q="${i}" class="rounded-xl p-2 text-sm font-bold ${qa===null?'bg-white/10':i===1?'bg-emerald-500 text-black':i===qa?'bg-rose-500':'bg-white/5'}">${o}<span class="en block text-xs font-normal">${['Revenue +39.6','Assets & liabilities +39.6','Equity +39.6','No change'][i]}</span></button>`).join('')}</div>
-${qa===null?'':`<p class="mt-2 text-sm">${qa===1?'✅ 答對！':'❌ 再看一次第 3 步的事件 ③。<button data-go="2" class="ml-1 rounded-full bg-amber-400 text-black font-black text-xs px-2 py-0.5">↩ 重看事件 ③ Replay</button> '}現金 +39.6（資產）、合約負債 +39.6（負債），天平兩邊一起變；還沒交屋，所以<b>不是營收</b>。<span class="en block text-slate-400">Cash up, contract liability up. Not revenue until handover.</span></p>`}</div>`,
+<div class="rounded-2xl bg-black/40 p-3"><b>負債的定義</b><span class="en block text-slate-400">Definition of a liability</span>因過去事項而負有的<b>現時義務</b>：銀行借款、欠供應商的<b>應付帳款</b>都是；預收客戶的訂金則是<b>合約負債</b>（IFRS 15）。</div>
+<div class="rounded-2xl bg-black/40 p-3"><b>流動 vs 非流動</b><span class="en block text-slate-400">Current vs non-current</span>依<b>營業週期</b>判斷：一艘大遊艇要造一年以上，造到一半的船仍列<b>流動資產</b>（存貨）（IAS 1）。</div></div>
+<div class="rounded-2xl bg-amber-400/10 ring-1 ring-amber-300/50 p-4 mt-3"><b>小測驗：${QZ[1].q}</b><span class="en block text-sm text-slate-400">Quiz: Tung Ho repays the bank 24 in cash. Which is right?</span>
+<div class="grid sm:grid-cols-4 gap-2 mt-2">${QZ[1].o.map((o,i)=>`<button data-q="${i}" class="rounded-xl p-2 text-sm font-bold ${qa===null?'bg-white/10':i===1?'bg-emerald-500 text-black':i===qa?'bg-rose-500':'bg-white/5'}">${o}<span class="en block text-xs font-normal">${['Profit −24','Assets & liabilities −24','Equity −24','Expense +24'][i]}</span></button>`).join('')}</div>
+${qa===null?'':`<p class="mt-2 text-sm">${qa===1?'✅ 答對！':'❌ 再看一次第 3 步的事件 ⑥。<button data-go="2" class="ml-1 rounded-full bg-amber-400 text-black font-black text-xs px-2 py-0.5">↩ 重看事件 ⑥ Replay</button> '}現金 −24（資產）、借款 −24（負債），天平兩邊一起變小；還錢<b>不是費用</b>，淨利和權益都不動。<span class="en block text-slate-400">Cash down, loan down. Not an expense.</span></p>`}</div>`,
 ()=>`<p class="text-xs font-bold text-violet-300">第 5 步 今日輸出 ・ <span class="en">Share what you learned</span></p>
 <div class="grid md:grid-cols-2 gap-3 mt-2 text-sm"><div class="rounded-2xl bg-black/40 p-3"><b>Threads 分享稿</b> <button data-cp="th" class="ml-2 rounded-full bg-white/10 px-2 text-xs">複製 Copy</button><pre id="th" class="whitespace-pre-wrap mt-2 text-slate-200" style="font-family:inherit">${TH2}</pre></div>
-<div class="rounded-2xl bg-black/40 p-3"><b>Google Flow 影片腳本（30 秒，中英字幕）</b> <button data-cp="fl" class="ml-2 rounded-full bg-white/10 px-2 text-xs">複製 Copy</button><pre id="fl" class="whitespace-pre-wrap mt-2 text-slate-200" style="font-family:inherit">鏡頭1（0–6秒）老闆站在空地上，手裡拿著地契，銀行員搖頭
-字幕：我有地，為什麼銀行說我借太多？／I own land. Why do I owe too much?
-鏡頭2（6–16秒）一座巨大的金色天平從地面升起，左邊堆滿房子模型
+<div class="rounded-2xl bg-black/40 p-3"><b>Google Flow 影片腳本（30 秒，中英字幕）</b> <button data-cp="fl" class="ml-2 rounded-full bg-white/10 px-2 text-xs">複製 Copy</button><pre id="fl" class="whitespace-pre-wrap mt-2 text-slate-200" style="font-family:inherit">鏡頭1（0–6秒）遊艇廠老闆站在船塢前，銀行員搖頭
+字幕：我有船、有廠房，為什麼銀行說我借太多？／I own yachts. Why do I owe too much?
+鏡頭2（6–16秒）一座巨大的金色天平從海面升起，左邊停滿半成品遊艇
 字幕：資產＝負債＋權益／Assets = Liabilities + Equity
-鏡頭3（16–26秒）天平右邊，銀行經理和股東疊羅漢，比例約一半一半
-字幕：405 億家當，近一半是借的／Half of NT$40bn is borrowed
-鏡頭4（26–30秒）老闆把地契翻過來，背面寫著「47% 銀行」，對鏡頭苦笑
-字幕：先看右邊，再說你有多少。D2 完成／Check the right side first. Day 2 done.</pre></div></div>
+鏡頭3（16–26秒）天平右邊，銀行經理和股東疊羅漢，銀行經理只佔約三分之一
+字幕：152 億家當，37% 是借的／37% of NT$15bn is borrowed
+鏡頭4（26–30秒）老闆把一疊鈔票還給銀行，天平兩邊同時變輕，仍然平衡
+字幕：還錢不是花錢，天平永遠平衡。D2 完成／Repaying is not spending. Day 2 done.</pre></div></div>
 <div class="mt-3 grid sm:grid-cols-[1fr_auto] gap-2 items-center"><input id="fb" maxlength="300" placeholder="一句感想：哪裡太難、太簡單、太長？（Claude 明天會看）" class="rounded-xl bg-black/40 ring-1 ring-white/20 px-3 py-2 text-sm"><span id="sync" class="text-xs text-slate-400">本機儲存 Saved locally</span></div><label class="mt-3 flex items-center gap-3 rounded-2xl bg-emerald-500/15 ring-1 ring-emerald-300/40 p-3 cursor-pointer"><input type="checkbox" id="lesDone" class="w-6 h-6 accent-emerald-400" ${st.d1?'checked':''}><b>D2 完成，勾進成長日記</b><span class="en text-sm text-slate-400">Mark Day 2 done</span></label>`];
 const TH2=`會計自學 D2／14
-老闆問：「我有地有廠房，銀行為什麼說我借太多？」
+老闆問：「我有船有廠房，銀行為什麼說我借太多？」
 
 資產負債表只有一條等式：
 資產 ＝ 負債 ＋ 權益
 你有的東西 ＝ 借來的 ＋ 自己的
 
-真實案例：高雄的京城建設（2524）
-2026/9/30 總資產 404.9 億
-＝ 負債 189.6 億 ＋ 權益 215.3 億
-每 100 元家當，約 47 元是借的。
-去年同期，土地和房子（存貨）占資產 9 成。
+真實案例：高雄的東哥遊艇（8478）
+2026/3/31 總資產 151.8 億
+＝ 負債 56.1 億 ＋ 權益 95.6 億
+每 100 元家當，約 37 元是借的。
+上一季還是 44%：一季內負債少了 15 億。
 
-冷知識：預售屋收的訂金不是營收，
-是「負債」——欠客戶一間房子。
+冷知識：還銀行錢不是「費用」，
+資產和負債一起變小，淨利一毛不動。
 
 Assets = Liabilities + Equity.
-（數字取自公司公告，以公開資訊觀測站為準）
+（數字取自公開財報整理，以公開資訊觀測站為準）
 （AI 協助整理）`;
 LES[1]={t:'D2',steps:['痛點','時間軸','動手','考點','輸出'],stepsEn:['Pain','Timeline','Try it','Exam','Output'],v:LV2,sim:simView2};
 /* ===== END LESSONS (add LES[i] above this line) ===== */
